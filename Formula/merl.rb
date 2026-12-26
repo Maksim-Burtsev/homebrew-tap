@@ -1,28 +1,28 @@
 class Merl < Formula
   desc "Keyboard-only code navigator for the terminal"
   homepage "https://github.com/Maksim-Burtsev/merl"
-  version "0.12.0"
+  version "0.12.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Maksim-Burtsev/merl/releases/download/v0.12.0/merl-aarch64-apple-darwin.tar.gz"
-      sha256 "0512fe1fd3a81a7eddbc546d6ec244acfd002fe79d5015ebcd6ac9d024ec0a41"
+      url "https://github.com/Maksim-Burtsev/merl/releases/download/v0.12.1/merl-aarch64-apple-darwin.tar.gz"
+      sha256 "c48f0ee41562bd18e5632914960adbb0f5bf91db8f65fa34c59e30efad94588a"
     end
     on_intel do
-      url "https://github.com/Maksim-Burtsev/merl/releases/download/v0.12.0/merl-x86_64-apple-darwin.tar.gz"
-      sha256 "8db33656239b4a49060ab7b705bfde5b28ec5f5c934935cf7f2ac81ec904ca7c"
+      url "https://github.com/Maksim-Burtsev/merl/releases/download/v0.12.1/merl-x86_64-apple-darwin.tar.gz"
+      sha256 "de5c89cdfb173b93886f1797467d55c1f07b2bf9b8b502fa2c3d793316fc55e8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Maksim-Burtsev/merl/releases/download/v0.12.0/merl-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7f75878d25481a6ef5917889f23eda84a7a7296782c95a68f411638493651af7"
+      url "https://github.com/Maksim-Burtsev/merl/releases/download/v0.12.1/merl-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8a90062c80f9b2d83c39c96a55a97d584452d958e710a873f1132d0dc32ed53c"
     end
     on_arm do
-      url "https://github.com/Maksim-Burtsev/merl/releases/download/v0.12.0/merl-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2a5ed7a98f914445598bf2a13e95b1d5f67656bc3ca79818059eccd9f5272d1c"
+      url "https://github.com/Maksim-Burtsev/merl/releases/download/v0.12.1/merl-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "111c0a01df5477b41a1f1fd66219e50c85671f09b6474cb2cdef5778b07c51a3"
     end
   end
 
@@ -31,6 +31,6 @@ class Merl < Formula
   end
 
   test do
-    assert_match "merl 0.12.0", shell_output("#{bin}/merl --version")
+    assert_match "merl 0.12.1", shell_output("#{bin}/merl --version")
   end
 end
